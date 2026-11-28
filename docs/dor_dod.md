@@ -1,7 +1,7 @@
 # Definition of Ready (DoR) e Definition of Done (DoD)
 
 Os dois checklists abaixo são usados em todas as Sprints. O registro de cada
-Sprint está na pasta [`docs/sprints`](./sprints/).
+Sprint está na sua própria pasta: [`sprint-1`](./sprint-1/), [`sprint-2`](./sprint-2/) e [`sprint-3`](./sprint-3/).
 
 ## DoR — Definition of Ready
 
@@ -40,6 +40,6 @@ por um membro diferente dos que a desenvolveram.
       está documentado ([Modelagem do Banco](./modelagem_banco.md))
 - [ ] O Manual do Usuário foi atualizado ([Manual do Usuário](./user_manual.md))
 - [ ] O Manual de Instalação foi atualizado, quando necessário
-      ([Manual de Instalação](./instalation_manual.md))
+      ([Manual de Instalação](./installation_manual.md))
 - [ ] A funcionalidade foi validada pela equipe e demonstrada na Review
 - [ ] A alteração foi integrada à `develop` por Pull Request

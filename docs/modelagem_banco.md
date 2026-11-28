@@ -517,4 +517,4 @@ uv run alembic upgrade head
 
 Para ver a versão atual e o histórico, use `uv run alembic current` e
 `uv run alembic history`. O passo a passo de instalação está no
-[Manual de Instalação](./instalation_manual.md).
+[Manual de Instalação](./installation_manual.md).

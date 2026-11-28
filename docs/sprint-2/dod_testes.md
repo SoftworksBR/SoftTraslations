@@ -3,7 +3,7 @@
 **Projeto:** Sistema de Gestão de Traduções — Aliança Traduções
 **Equipe:** Softworks — Fatec, ADS, 2026-2
 **Elaborado em:** 20/10/2026
-**Documentos relacionados:** `Backlog_Sprint2.md` · `DoR_Sprint2.md` (critérios de aceite CA-xx.y citados abaixo)
+**Documentos relacionados:** [`backlog.md`](./backlog.md) · [`dor.md`](./dor.md) (critérios de aceite CA-xx.y citados abaixo)
 **Referência:** Guia de PO (Fatec) — o DoD é um checklist verificado por um membro **diferente** dos que desenvolveram a story.
 
 ---

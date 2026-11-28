@@ -7,7 +7,7 @@ desenvolvimento pelo Expo Go.
 ## Executar localmente
 
 O guia completo de configuração do backend, PostgreSQL, variáveis de ambiente
-e execução em rede está no [Manual de Instalação](../docs/instalation_manual.md).
+e execução em rede está no [Manual de Instalação](../docs/installation_manual.md).
 
 Na pasta `Front-Geral`, instale as dependências e inicie a versão web:
 

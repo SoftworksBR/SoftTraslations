@@ -36,4 +36,4 @@ Checklists usados: [DoR e DoD](../dor_dod.md). Backlog completo do produto:
 
 Os checklists gerais em [`dor_dod.md`](../dor_dod.md) valem para esta Sprint. As
 histórias da Sprint 1 têm continuidade, com mais detalhamento, no
-[Backlog da Sprint 2](./sprint-2/Backlog_Sprint2.md).
+[Backlog da Sprint 2](../sprint-2/README.md).

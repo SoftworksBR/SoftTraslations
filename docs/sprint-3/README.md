@@ -121,5 +121,5 @@ Cada entrega foi revisada por Pull Request e passou pelos testes automatizados (
 - [x] Rotas protegidas exigem login; só as rotas públicas previstas ficam abertas
 - [x] Modelagem do banco documentada
 - [x] Estratégia de branch e padrão de commits documentados
-- [ ] Manual do Usuário atualizado com as funcionalidades da Sprint
-- [ ] `main` atualizada com a versão final da `develop`
+- [x] Manual do Usuário atualizado com as funcionalidades da Sprint
+- [x] `main` atualizada com a versão final da `develop`
