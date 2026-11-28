@@ -9,7 +9,7 @@ Sprint.
 | Documento | Conteúdo |
 |---|---|
 | [Manual de Instalação](./installation_manual.md) | Como instalar, configurar e executar o backend e o frontend |
-| [Manual do Usuário](./user_manual.md) | Fluxos de cada perfil de usuário e limitações conhecidas |
+| [Manual do Usuário](./user_manual.md) | Fluxos de cada perfil de usuário |
 | [Modelagem do Banco de Dados](./modelagem_banco.md) | Diagramas, dicionário de tabelas, regras e migrations |
 | [Fluxo solicitação–orçamento–projeto](./fluxo_orcamento_projetos.md) | Notas técnicas do fluxo principal do sistema |
 | [DoR e DoD](./dor_dod.md) | Checklists de Definition of Ready e Definition of Done |

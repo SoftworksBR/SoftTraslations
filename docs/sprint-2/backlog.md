@@ -144,8 +144,7 @@ O que o manual do cliente traz para o freelancer: perfil (forma de tratamento, t
 | D-06 | Quais campos do manual Plunet são realmente necessários? O cliente pediu antes para não replicar o sistema atual 1 para 1 | Cliente | S2-07, S2-22 a S2-26 |
 | D-07 | Mapeamento de perfis e permissões prometido pelo cliente em 05/09 | Cliente | S2-21, S2-28 |
 | D-08 | Lista de idiomas e especialidades prometida pelo cliente | Cliente | S2-01, S2-22 (enquanto isso, usar a lista do manual como semente provisória) |
-| D-10 | Modelo de preço: o repositório usa preço por palavra por serviço e par de idiomas; o DoR original previa fator multiplicador e itens adicionais (taxa administrativa, urgência, certificações). Itens adicionais entram nesta sprint? Multi-moeda? | Equipe + cliente | S2-03, S2-10 |
-| D-11 | Atribuição automática "melhor posicionado" adiada: comunicar ao cliente e ao professor | PO | S2-14 |
+| D-10 | Modelo de preço: preço por palavra, por serviço e par de idiomas. | Equipe + cliente | S2-03, S2-10 |
 | D-12 | Grupos de permissão configuráveis (#19): o README os adia; o cliente espera perfis granulares | Equipe + professor | S2-21, S2-28 |
 | D-13 | Perfil Tradutor Interno (TQA): o que ele pode fazer além de ver o painel? | Cliente | S2-21 |
 | D-15 | Banco híbrido com MongoDB: continua valendo? Hoje tudo está em PostgreSQL | Equipe | Arquitetura/documentação |

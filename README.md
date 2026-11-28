@@ -70,8 +70,8 @@ com banco relacional e NoSQL acessados por ORM.
 - Painel do administrador com indicadores, e gerenciamento de contas internas.
 - Trilha de auditoria das ações (MongoDB).
 
-O [Manual do Usuário](docs/user_manual.md) registra os fluxos de cada perfil e
-as limitações conhecidas; o [Manual de Instalação](docs/installation_manual.md)
+O [Manual do Usuário](docs/user_manual.md) registra os fluxos de cada perfil; o
+[Manual de Instalação](docs/installation_manual.md)
 descreve como executar o projeto.
 
 ---
@@ -80,23 +80,19 @@ descreve como executar o projeto.
 
 > **Estimativa:** esforço relativo em story points (sequência de Fibonacci), definido pelo Product Owner a partir da complexidade de cada história e das estimativas de horas das tarefas de cada Sprint.
 
-O backlog abaixo é o planejamento do produto, não uma lista de recursos
-garantidamente implementados. Consulte a seção [Recursos disponíveis](#available-features)
-e os manuais para entender o que pode ser utilizado hoje.
-
 | Rank | Prioridade | User Story | Estimativa | Sprint |
 |---:|---|---|---:|---|
 | 1 | Alta | Como administrador, quero cadastrar os funcionários internos, informando seus dados e o perfil de acesso, para organizar o acesso da equipe ao sistema. | 5 | Sprint 1 |
 | 2 | Alta | Como gestor de projeto, quero pré-cadastrar um freelancer com seus dados básicos, para convidá-lo a completar o cadastro e se juntar à equipe de prestadores. | 5 | Sprint 1 |
-| 3 | Alta | Como freelancer, quero completar meu cadastro informando tipo (tradutor/revisor/formatador/intérprete), habilidades, idiomas e documentos comprobatórios, para finalizar minha entrada na base de prestadores. | 8 | Sprint 1 |
+| 3 | Alta | Como freelancer, quero completar meu cadastro informando meus dados pessoais, especialização, valor por hora e os idiomas de origem e de destino com que trabalho, para finalizar minha entrada na base de prestadores. | 8 | Sprint 1 |
 | 4 | Alta | Como freelancer, quero que meu cadastro seja ativado automaticamente quando eu completar minhas informações, para acessar o sistema sem esperar uma aprovação manual. | 3 | Sprint 1 |
-| 5 | Alta | Como atendimento, quero cadastrar empresas clientes com seus departamentos e contatos, para organizar quem solicita os serviços. | 5 | Sprint 1 |
-| 6 | Alta | Como gestor de projeto, quero cadastrar e editar modelos de workflow reutilizáveis, com suas etapas e o tipo de freelancer necessário em cada uma, para agilizar a montagem de novos projetos. | 8 | Sprint 1 |
-| 7 | Alta | Como administrador, quero cadastrar tabelas de preço por par de idioma e itens adicionais, para uso na montagem de orçamentos. | 5 | Sprint 1 |
+| 5 | Alta | Como atendimento, quero cadastrar empresas clientes com seus contatos, para organizar quem solicita os serviços. | 5 | Sprint 1 |
+| 6 | Alta | Como gestor de projeto, quero cadastrar e editar modelos de workflow reutilizáveis, com suas etapas, para agilizar a montagem de novos projetos. | 8 | Sprint 1 |
+| 7 | Alta | Como administrador, quero cadastrar a tabela de preços por serviço e par de idiomas, para uso na montagem de orçamentos. | 5 | Sprint 1 |
 | 8 | Alta | Como atendimento, quero criar um orçamento a partir de uma Requisição ou solicitação do cliente, para formalizar o pedido de serviço. | 8 | Sprint 2 |
 | 9 | Alta | Como atendimento, quero registrar a aprovação do orçamento pelo cliente, para gerar a ordem de serviço. | 5 | Sprint 2 |
 | 10 | Alta | Como gestor de projeto, quero definir as etapas de uma ordem de serviço a partir de um modelo de workflow, para estruturar o projeto. | 8 | Sprint 2 |
-| 11 | Alta | Como gestor de projeto, quero selecionar ou atribuir freelancers para cada etapa, escolhendo entre atribuição automática (melhor posicionado ou primeiro a aceitar) ou manual (requisitar disponibilidade ou atribuição direta), para adequar o método a cada caso. | 13 | Sprint 2 |
+| 11 | Alta | Como gestor de projeto, quero selecionar ou atribuir freelancers para cada etapa, escolhendo entre requisitar a disponibilidade de freelancers (o primeiro a aceitar fica com a etapa) ou a atribuição direta, para adequar o método a cada caso. | 13 | Sprint 2 |
 | 12 | Alta | Como freelancer, quero visualizar e aceitar os trabalhos disponibilizados a mim, para saber o que preciso executar. | 5 | Sprint 2 |
 | 13 | Média | Como freelancer, quero entregar o arquivo referente à minha etapa, para concluir minha parte do trabalho. | 5 | Sprint 2 |
 | 14 | Média | Como gestor de projeto, quero que o sistema encaminhe automaticamente o trabalho para o freelancer da próxima etapa assim que uma etapa for entregue, para manter o fluxo sem intervenção manual. | 8 | Sprint 2 |
@@ -110,7 +106,8 @@ e os manuais para entender o que pode ser utilizado hoje.
 | 22 | Média | Como gestor, quero controlar as alterações dos projetos, para garantir a rastreabilidade das ações realizadas. | 13 | Sprint 3 |
 | 23 | Média | Como atendente, quero enviar um email referente ao orçamento, para que o cliente tenha a confirmação do início do projeto. | 8 | Sprint 3 |
 | 24 | Baixa | Como administrador, quero consultar requisições, orçamentos, ordens de serviço e financeiro, para acompanhar o desempenho do negócio. | 5 | Sprint 3 |
---- 
+
+---
 
 ## 📅 <span id="timeline">Cronograma de evolução</span>
 
@@ -135,7 +132,6 @@ timeline
 | 1 | 07/09/2026 a 27/09/2026 | Fundação da plataforma e solicitações | [Documentação da Sprint 1](docs/sprint-1/README.md) — [Backlog](docs/sprint-1/backlog.md), [DoR](docs/sprint-1/dor.md) e [DoD e testes](docs/sprint-1/dod_testes.md) |
 | 2 | 05/10/2026 a 25/10/2026 | Configurações, cadastros, orçamento, projetos e distribuição do trabalho | [Documentação da Sprint 2](docs/sprint-2/README.md) — [Backlog](docs/sprint-2/backlog.md), [DoR](docs/sprint-2/dor.md) e [DoD e testes](docs/sprint-2/dod_testes.md) |
 | 3 | 02/11/2026 a 22/11/2026 | Financeiro, comunicação, rastreabilidade e painel | [Documentação da Sprint 3](docs/sprint-3/README.md) — [Backlog](docs/sprint-3/backlog.md), [DoR](docs/sprint-3/dor.md) e [DoD e testes](docs/sprint-3/dod_testes.md) |
-
 
 ---
 

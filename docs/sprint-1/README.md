@@ -25,11 +25,11 @@ Checklists gerais: [DoR e DoD](../dor_dod.md). Backlog completo do produto:
 |---:|---|---|---:|
 | 1 | Alta | Como administrador, quero cadastrar os funcionários internos, informando seus dados e o perfil de acesso, para organizar o acesso da equipe ao sistema. | 5 |
 | 2 | Alta | Como gestor de projeto, quero pré-cadastrar um freelancer com seus dados básicos, para convidá-lo a completar o cadastro e se juntar à equipe de prestadores. | 5 |
-| 3 | Alta | Como freelancer, quero completar meu cadastro informando tipo (tradutor/revisor/formatador/intérprete), habilidades, idiomas e documentos comprobatórios, para finalizar minha entrada na base de prestadores. | 8 |
+| 3 | Alta | Como freelancer, quero completar meu cadastro informando meus dados pessoais, especialização, valor por hora e os idiomas de origem e de destino com que trabalho, para finalizar minha entrada na base de prestadores. | 8 |
 | 4 | Alta | Como freelancer, quero que meu cadastro seja ativado automaticamente quando eu completar minhas informações, para acessar o sistema sem esperar uma aprovação manual. | 3 |
-| 5 | Alta | Como atendimento, quero cadastrar empresas clientes com seus departamentos e contatos, para organizar quem solicita os serviços. | 5 |
-| 6 | Alta | Como gestor de projeto, quero cadastrar e editar modelos de workflow reutilizáveis, com suas etapas e o tipo de freelancer necessário em cada uma, para agilizar a montagem de novos projetos. | 8 |
-| 7 | Alta | Como administrador, quero cadastrar tabelas de preço por par de idioma e itens adicionais, para uso na montagem de orçamentos. | 5 |
+| 5 | Alta | Como atendimento, quero cadastrar empresas clientes com seus contatos, para organizar quem solicita os serviços. | 5 |
+| 6 | Alta | Como gestor de projeto, quero cadastrar e editar modelos de workflow reutilizáveis, com suas etapas, para agilizar a montagem de novos projetos. | 8 |
+| 7 | Alta | Como administrador, quero cadastrar a tabela de preços por serviço e par de idiomas, para uso na montagem de orçamentos. | 5 |
 
 **Total estimado:** 39 story points.
 
