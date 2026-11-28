@@ -43,7 +43,7 @@ A Sprint 2 dá continuidade a todas as histórias da Sprint 1, com o detalhament
 
 | História da Sprint 1 | Onde entra na Sprint 2 |
 |---|---|
-| S1-1 — grupo de permissão | S2-21 (perfis e menus, versão mínima) e S2-28 (grupos configuráveis) |
+| S1-1 — cadastro de funcionários internos | S2-04 e S2-21 (perfis e menus) |
 | S1-2 — pré-cadastro do freelancer | S2-06 |
 | S1-3 — completar cadastro | S2-07, S2-22 a S2-26 |
 | S1-4 — ativação do cadastro do freelancer | S2-08 |

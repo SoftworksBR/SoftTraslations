@@ -8,8 +8,16 @@ cadastros, workflows e tabela de preços.
 **Meta da Sprint:** como a equipe não definiu um subconjunto menor, todas as
 User Stories abaixo são Meta, conforme a regra do Product Owner.
 
-Checklists usados: [DoR e DoD](../dor_dod.md). Backlog completo do produto:
+Checklists gerais: [DoR e DoD](../dor_dod.md). Backlog completo do produto:
 [README](../../README.md#backlog).
+
+## Documentos desta Sprint
+
+| Documento | Conteúdo |
+|---|---|
+| [Backlog da Sprint](./backlog.md) | Histórias, estimativas e continuidade na Sprint 2 |
+| [DoR](./dor.md) | Critérios de aceitação, regras de negócio e mensagens de cada história |
+| [DoD e testes](./dod_testes.md) | Definition of Done e verificação da Sprint |
 
 ## Backlog da Sprint
 
@@ -27,13 +35,7 @@ Checklists usados: [DoR e DoD](../dor_dod.md). Backlog completo do produto:
 
 ## MVP da Sprint 1
 
-- CRUD básico de Administradores, Gestores e Atendentes, feito pelo Administrador.
-- Pré-cadastro do Freelancer pelo Gestor.
-- Conclusão de cadastro pelo Freelancer.
-- Cadastro de Workflow pelo Gestor.
-
-## DoR e DoD da Sprint 1
-
-Os checklists gerais em [`dor_dod.md`](../dor_dod.md) valem para esta Sprint. As
-histórias da Sprint 1 têm continuidade, com mais detalhamento, no
-[Backlog da Sprint 2](../sprint-2/README.md).
+- [1] CRUD básico de Administradores, Gestores e Atendentes, feito pelo Administrador.
+- [2] Pré-cadastro do Freelancer pelo Gestor.
+- [3] Conclusão de cadastro pelo Freelancer.
+- [4] Cadastro de Workflow pelo Gestor.

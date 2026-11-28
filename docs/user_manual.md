@@ -9,16 +9,16 @@ diretamente.
 ## Sumário
 
 - [O que o sistema faz](#o-que-o-sistema-faz)
-- [Solicitar um serviço](#solicitar-um-servico)
+- [Solicitar um serviço](#solicitar-um-serviço)
 - [Assistente virtual](#assistente-virtual)
 - [Entrar e navegar](#entrar-e-navegar)
 - [Administrador](#administrador)
 - [Atendimento](#atendimento)
 - [Gestor de projetos](#gestor-de-projetos)
 - [Tradutor freelancer](#tradutor-freelancer)
-- [Situações e regras do fluxo](#situacoes-e-regras-do-fluxo)
+- [Situações e regras do fluxo](#situações-e-regras-do-fluxo)
 - [Problemas comuns](#problemas-comuns)
-- [Evoluções previstas](#evolucoes-previstas)
+- [Evoluções previstas](#evoluções-previstas)
 
 ## O que o sistema faz
 

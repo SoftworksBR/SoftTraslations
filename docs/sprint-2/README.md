@@ -10,8 +10,7 @@ obrigatória; as faixas *Planejada* (16 a 21) e *Complementar* (22 a 28) entram 
 ordem de prioridade, conforme o guia do Product Owner.
 
 Checklists gerais: [DoR e DoD](../dor_dod.md). Backlog completo do produto:
-[README](../../README.md#backlog). MVP da Sprint:
-[README](../../README.md#-mvp-mínimo-produto-viável--sprint-2).
+[README](../../README.md#backlog).
 
 ## Documentos desta Sprint
 
@@ -55,3 +54,11 @@ Checklists gerais: [DoR e DoD](../dor_dod.md). Backlog completo do produto:
 | 28 | Complementar | S2-28 | Como administrador, quero criar e editar grupos de permissão com controles por módulo e ação, para adaptar os perfis internos à estrutura real da empresa. | 13 |
 
 **Total estimado:** 145 story points. A *Meta* (rank 1 a 15) é a entrega obrigatória; a faixa *Planejada* (16 a 21) e a *Complementar* (22 a 28) entram em ordem de prioridade, de cima para baixo.
+
+## MVP da Sprint 2
+
+1. **Orçamento e ordem de serviço (itens 8, 9 e 17):** o atendimento cria um orçamento a partir de uma requisição, informa prazo e observações, ajusta o valor final sem alterar a tabela de preços e registra a aprovação do cliente. A aprovação gera uma ordem de serviço vinculada à requisição e ao orçamento.
+2. **Preparação e distribuição do projeto (itens 10, 11 e 18):** o gestor cria o projeto da ordem de serviço usando um workflow existente, acompanha ordens com e sem freelancer atribuído e distribui cada etapa. No MVP, a atribuição pode ser direta pelo gestor ou por solicitação de disponibilidade a candidatos selecionados, com encaminhamento ao primeiro candidato que aceitar.
+3. **Execução das etapas (itens 12, 13 e 16):** o freelancer consulta os trabalhos disponibilizados, aceita uma solicitação de disponibilidade e visualiza somente as etapas atribuídas a si. Em cada etapa, pode enviar o arquivo de entrega e acompanhar sua situação.
+4. **Progressão e encerramento (itens 14 e 15):** após a entrega de uma etapa, o sistema encaminha o trabalho à próxima etapa definida no workflow. O gestor consegue conferir o progresso e só pode marcar o projeto como concluído quando todas as etapas tiverem sido entregues.
+5. **Acesso por perfil (requisito transversal, versão mínima):** o MVP mantém o controle de acesso pelos perfis existentes — atendimento, gestor, administrador e freelancer — e garante que cada perfil opere somente nas áreas autorizadas.
