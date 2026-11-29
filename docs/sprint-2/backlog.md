@@ -2,8 +2,8 @@
 
 **Projeto:** Sistema de Gestão de Traduções — Aliança Traduções
 **Equipe:** Softworks — Fatec, ADS, 2026-2
-**Documento elaborado em:** 20/10/2026 (Sprint 2 em andamento)
-**Documentos relacionados:** `DoR_Sprint2.md` (detalhamento de cada story e critérios de aceite) · `DoD_Testes_Sprint2.md` (Definition of Done, plano de testes e aprovação)
+**Documento elaborado em:** 20/10/2026
+**Documentos relacionados:** [`dor.md`](./dor.md) (detalhamento de cada story e critérios de aceite) · [`dod_testes.md`](./dod_testes.md) (Definition of Done, plano de testes e aprovação)
 **Referência:** Guia de Product Owner (Fatec) — apenas User Stories que cumprem o DoR podem fazer parte de um Backlog de Sprint; as de maior prioridade são selecionadas primeiro; a Meta é o subconjunto de entrega obrigatória e inegociável.
 
 ---
@@ -43,7 +43,7 @@ A Sprint 2 dá continuidade a todas as histórias da Sprint 1, com o detalhament
 
 | História da Sprint 1 | Onde entra na Sprint 2 |
 |---|---|
-| S1-1 — grupo de permissão | S2-21 (perfis e menus, versão mínima) e S2-28 (grupos configuráveis) |
+| S1-1 — cadastro de funcionários internos | S2-04 e S2-21 (perfis e menus) |
 | S1-2 — pré-cadastro do freelancer | S2-06 |
 | S1-3 — completar cadastro | S2-07, S2-22 a S2-26 |
 | S1-4 — ativação do cadastro do freelancer | S2-08 |
@@ -144,8 +144,7 @@ O que o manual do cliente traz para o freelancer: perfil (forma de tratamento, t
 | D-06 | Quais campos do manual Plunet são realmente necessários? O cliente pediu antes para não replicar o sistema atual 1 para 1 | Cliente | S2-07, S2-22 a S2-26 |
 | D-07 | Mapeamento de perfis e permissões prometido pelo cliente em 05/09 | Cliente | S2-21, S2-28 |
 | D-08 | Lista de idiomas e especialidades prometida pelo cliente | Cliente | S2-01, S2-22 (enquanto isso, usar a lista do manual como semente provisória) |
-| D-10 | Modelo de preço: o repositório usa preço por palavra por serviço e par de idiomas; o DoR original previa fator multiplicador e itens adicionais (taxa administrativa, urgência, certificações). Itens adicionais entram nesta sprint? Multi-moeda? | Equipe + cliente | S2-03, S2-10 |
-| D-11 | Atribuição automática "melhor posicionado" adiada: comunicar ao cliente e ao professor | PO | S2-14 |
+| D-10 | Modelo de preço: preço por palavra, por serviço e par de idiomas. | Equipe + cliente | S2-03, S2-10 |
 | D-12 | Grupos de permissão configuráveis (#19): o README os adia; o cliente espera perfis granulares | Equipe + professor | S2-21, S2-28 |
 | D-13 | Perfil Tradutor Interno (TQA): o que ele pode fazer além de ver o painel? | Cliente | S2-21 |
 | D-15 | Banco híbrido com MongoDB: continua valendo? Hoje tudo está em PostgreSQL | Equipe | Arquitetura/documentação |

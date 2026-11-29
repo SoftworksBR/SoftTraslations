@@ -3,7 +3,7 @@
 **Projeto:** Sistema de Gestão de Traduções — Aliança Traduções
 **Equipe:** Softworks — Fatec, ADS, 2026-2
 **Elaborado em:** 20/10/2026
-**Documentos relacionados:** `Backlog_Sprint2.md` · `DoR_Sprint2.md` (critérios de aceite CA-xx.y citados abaixo)
+**Documentos relacionados:** [`backlog.md`](./backlog.md) · [`dor.md`](./dor.md) (critérios de aceite CA-xx.y citados abaixo)
 **Referência:** Guia de PO (Fatec) — o DoD é um checklist verificado por um membro **diferente** dos que desenvolveram a story.
 
 ---
@@ -180,7 +180,7 @@ A Sprint é apresentada ao cliente e ao professor com o incremento funcionando, 
 Antes ou durante a Sprint Review, o cliente deve confirmar, em linguagem simples:
 - [ ] Os campos de cadastro de usuário interno, Empresa, Pessoa e freelancer estão corretos
 - [ ] O fluxo de orçamento está como eles trabalham (registro pelo Atendimento, ajuste de valor, aprovação, geração da OS)
-- [ ] A forma de atribuir trabalho (direta e solicitação de disponibilidade) atende — e que a seleção automática "melhor posicionado" virá depois
+- [ ] A forma de atribuir trabalho (direta e solicitação de disponibilidade) atende
 - [ ] O freelancer não ver valores do cliente atende à expectativa de confidencialidade
-- [ ] O formato do preço (por palavra, por serviço e par de idiomas) é suficiente, ou se os itens adicionais precisam entrar
-- [ ] As respostas pendentes: CNPJ e departamentos, mapeamento de perfis e permissões, lista oficial de idiomas e especialidades
+- [ ] O formato do preço (por palavra, por serviço e par de idiomas) é suficiente
+- [ ] As respostas do cliente sobre CNPJ e departamentos, mapeamento de perfis e permissões, lista oficial de idiomas e especialidades
