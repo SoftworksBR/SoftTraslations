@@ -1,6 +1,6 @@
 # Backend do SoftTranslations
 
-API REST desenvolvida com FastAPI, SQLAlchemy assíncrono e PostgreSQL. A configuração detalhada do ambiente local, incluindo o frontend, está no [Manual de Instalação](../docs/instalation_manual.md).
+API REST desenvolvida com FastAPI, SQLAlchemy assíncrono e PostgreSQL. A configuração detalhada do ambiente local, incluindo o frontend, está no [Manual de Instalação](../docs/installation_manual.md).
 
 ## Requisitos
 

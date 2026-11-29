@@ -2,8 +2,8 @@
 
 **Projeto:** Sistema de Gestão de Traduções — Aliança Traduções
 **Equipe:** Softworks — Fatec, ADS, 2026-2
-**Documento elaborado em:** 20/10/2026 (Sprint 2 em andamento)
-**Documentos relacionados:** `DoR_Sprint2.md` (detalhamento de cada story e critérios de aceite) · `DoD_Testes_Sprint2.md` (Definition of Done, plano de testes e aprovação)
+**Documento elaborado em:** 20/10/2026
+**Documentos relacionados:** [`dor.md`](./dor.md) (detalhamento de cada story e critérios de aceite) · [`dod_testes.md`](./dod_testes.md) (Definition of Done, plano de testes e aprovação)
 **Referência:** Guia de Product Owner (Fatec) — apenas User Stories que cumprem o DoR podem fazer parte de um Backlog de Sprint; as de maior prioridade são selecionadas primeiro; a Meta é o subconjunto de entrega obrigatória e inegociável.
 
 ---

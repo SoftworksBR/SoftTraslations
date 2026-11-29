@@ -71,7 +71,7 @@ com banco relacional e NoSQL acessados por ORM.
 - Trilha de auditoria das ações (MongoDB).
 
 O [Manual do Usuário](docs/user_manual.md) registra os fluxos de cada perfil e
-as limitações conhecidas; o [Manual de Instalação](docs/instalation_manual.md)
+as limitações conhecidas; o [Manual de Instalação](docs/installation_manual.md)
 descreve como executar o projeto.
 
 ---
@@ -140,7 +140,7 @@ e os manuais para entender o que pode ser utilizado hoje.
 
 ### 📈 Backlog da Sprint 2
 
-O backlog completo da Sprint, com origem, confiança e situação de cada história, está em [Backlog_Sprint2.md](docs/sprints/sprint-2/Backlog_Sprint2.md); o detalhamento (DoR) e a DoD ficam em [DoR_Sprint2.md](docs/sprints/sprint-2/DoR_Sprint2.md) e [DoD_Testes_Sprint2.md](docs/sprints/sprint-2/DoD_Testes_Sprint2.md). Ele dá continuidade às histórias da Sprint 1 (S1-1 a S1-7), as configurações e cadastros pedidos pelo cliente e as histórias do Backlog de Produto de rank 8 a 19 (coluna *Origem* do documento).
+O backlog completo da Sprint, com a origem de cada história, está em [backlog.md](docs/sprint-2/backlog.md); o detalhamento (DoR) e a DoD ficam em [dor.md](docs/sprint-2/dor.md) e [dod_testes.md](docs/sprint-2/dod_testes.md). Ele dá continuidade às histórias da Sprint 1 (S1-1 a S1-7), as configurações e cadastros pedidos pelo cliente e as histórias do Backlog de Produto de rank 8 a 19 (coluna *Origem* do documento).
 
 | Rank | Faixa | ID | User Story | Estimativa |
 |---:|---|---|---|---:|
@@ -210,7 +210,7 @@ O backlog completo da Sprint, com origem, confiança e situação de cada histó
    filtro de tradutores por idioma, edição do orçamento com anexos e oferta da
    etapa a até dois tradutores.
 
-Detalhes e situação de cada item: [Sprint 3](docs/sprints/sprint-3.md).
+Detalhes de cada item: [Sprint 3](docs/sprint-3/README.md).
 
 ---
 
@@ -234,14 +234,10 @@ timeline
 
 | Sprint | Período | Objetivo | Documentação |
 |---|---|---|---|
-| 1 | 07/09/2026 a 27/09/2026 | Fundação da plataforma e solicitações | [Documentação da Sprint 1](docs/sprints/sprint-1.md) |
-| 2 | 05/10/2026 a 25/10/2026 | Configurações, cadastros, orçamento, projetos e distribuição do trabalho | [Backlog e MVP](#-backlog-da-sprint-2); [Backlog detalhado](docs/sprints/sprint-2/Backlog_Sprint2.md), [DoR](docs/sprints/sprint-2/DoR_Sprint2.md) e [DoD e testes](docs/sprints/sprint-2/DoD_Testes_Sprint2.md) |
-| 3 | 02/11/2026 a 22/11/2026 | Financeiro, comunicação, rastreabilidade e painel | [Documentação da Sprint 3](docs/sprints/sprint-3.md) |
+| 1 | 07/09/2026 a 27/09/2026 | Fundação da plataforma e solicitações | [Documentação da Sprint 1](docs/sprint-1/README.md) |
+| 2 | 05/10/2026 a 25/10/2026 | Configurações, cadastros, orçamento, projetos e distribuição do trabalho | [Documentação da Sprint 2](docs/sprint-2/README.md) — [Backlog](docs/sprint-2/backlog.md), [DoR](docs/sprint-2/dor.md) e [DoD e testes](docs/sprint-2/dod_testes.md) |
+| 3 | 02/11/2026 a 22/11/2026 | Financeiro, comunicação, rastreabilidade e painel | [Documentação da Sprint 3](docs/sprint-3/README.md) |
 
----|---|---|---|---|
-| 1 | _a preencher_ | Fundação da plataforma e solicitações | [Backlog e MVP](#-backlog-da-sprint-1) | _a preencher_ |
-| 2 | _a preencher_ | Orçamento, projetos e distribuição do trabalho | [Backlog e MVP](#-backlog-da-sprint-2) | _a preencher_ |
-| 3 | _a preencher_ | Financeiro, comunicação, rastreabilidade e painel | [Documentação da Sprint 3](docs/sprints/sprint-3.md) | _a preencher_ |
 
 ---
 
@@ -289,7 +285,7 @@ SoftTraslations/
 │   ├── app/                 telas por perfil (atendente, gestor, tradutor, admin)
 │   ├── components/          componentes reutilizáveis
 │   └── services/            chamadas à API
-└── docs/                    documentação do projeto
+└── docs/                    documentação (geral na raiz; sprint-1/, sprint-2/ e sprint-3/)
 ```
 
 ---
@@ -297,7 +293,7 @@ SoftTraslations/
 ## ▶️ <span id="run">Como executar, usar e testar</span>
 
 O passo a passo completo, com Windows e Linux, está no
-[Manual de Instalação](docs/instalation_manual.md). Em resumo, com PostgreSQL
+[Manual de Instalação](docs/installation_manual.md). Em resumo, com PostgreSQL
 em execução e um banco `soft_translations_db` criado:
 
 ```bash
@@ -324,19 +320,24 @@ npm run web                 # ou: npx expo start --lan, para o Expo Go
 
 ## 📚 <span id="documents">Manuais e Documentação</span>
 
-Pasta de documentação: [`docs/`](docs/).
+Pasta de documentação: [`docs/`](docs/) (índice em [`docs/README.md`](docs/README.md)).
 
-- [Manual de Instalação](docs/instalation_manual.md)
+**Documentos gerais**
+
+- [Manual de Instalação](docs/installation_manual.md)
 - [Manual do Usuário](docs/user_manual.md)
 - [Modelagem do Banco de Dados](docs/modelagem_banco.md)
 - [Documentação do backend e da API](backend/README.md)
-- [Notas técnicas do fluxo solicitação–orçamento–projeto](docs/FLUXO_ORCAMENTO_E_PROJETOS.md)
+- [Notas técnicas do fluxo solicitação–orçamento–projeto](docs/fluxo_orcamento_projetos.md)
 - [Checklists de DoR e DoD](docs/dor_dod.md)
 - [Estratégia de Branch](docs/estrategia_branch.md)
 - [Padrão de Mensagens de Commit](docs/padrao_commits.md)
-- Documentação por Sprint: [Sprint 1](docs/sprints/sprint-1.md),
-  [Sprint 2](docs/sprints/sprint-2/Backlog_Sprint2.md) e
-  [Sprint 3](docs/sprints/sprint-3.md).
+
+**Documentação por Sprint**
+
+- [Sprint 1](docs/sprint-1/README.md)
+- [Sprint 2](docs/sprint-2/README.md)
+- [Sprint 3](docs/sprint-3/README.md)
 
 ---
 

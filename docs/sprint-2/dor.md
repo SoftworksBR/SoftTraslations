@@ -5,7 +5,7 @@
 **Elaborado em:** 20/10/2026
 **Referência:** Guia de Product Owner (Fatec) — só uma User Story com DoR completo pode entrar em um Backlog de Sprint. Cada story abaixo traz: regras de negócio, dados (com tipo e validação), mensagens de confirmação/erro/aviso, esboço de tela e **critérios de aceite** (exigidos também pelo checklist do README do repositório).
 
-**Marcas de confiança:** ✅ confirmado pelo cliente · 🔶 proposta do PO/equipe (validar) · ❓ depende de decisão pendente (ver `Backlog_Sprint2.md`, seção 7).
+**Marcas de confiança:** ✅ confirmado pelo cliente · 🔶 proposta do PO/equipe (validar) · ❓ depende de decisão pendente (ver [`backlog.md`](./backlog.md), seção 7).
 **Regra geral de linguagem:** nomes de entidades, tabelas e campos no código ficam em **inglês**; textos de tela e mensagens em **português**, usando o vocabulário do cliente. Os valores de enum permanecem em português (ex.: `tradutor`, `revisor`), como já ocorre em `Roles`.
 
 **Regras transversais (valem para todas as stories):**
