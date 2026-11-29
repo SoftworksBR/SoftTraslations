@@ -85,7 +85,7 @@
 - Só o Administrador cria e edita; Atendimento consulta (precisa dela para o orçamento).
 - Uma entrada ativa por combinação serviço + idioma de origem + idioma de destino.
 - Origem e destino devem ser diferentes; só idiomas e serviços ativos podem ser escolhidos.
-- O preço é **por palavra**, como no repositório hoje. ❓ D-10: o DoR original previa fator multiplicador por par de idiomas e itens adicionais (taxa administrativa, urgência, certificações). O cliente pediu para **não** replicar o sistema atual 1 para 1; confirmar se os itens adicionais e a multi-moeda entram nesta sprint. Se não entrarem, registrar como adiados.
+- O preço é **por palavra**, como no repositório hoje. O cliente pediu para **não** replicar o sistema atual 1 para 1; o modelo de preço desta sprint é por serviço e par de idiomas (D-10).
 - Alterar um preço **não** altera orçamentos já criados (o orçamento guarda o valor calculado na data).
 
 **Dados**
@@ -100,7 +100,7 @@
 - Erro: "Já existe um preço para este serviço e par de idiomas." · "Origem e destino não podem ser o mesmo idioma."
 - Aviso: "O novo preço vale apenas para orçamentos futuros."
 
-**Esboço de tela:** grade filtrável (serviço, origem, destino, preço, ativo); formulário em modal; ❓ seção de itens adicionais, se confirmada.
+**Esboço de tela:** grade filtrável (serviço, origem, destino, preço, ativo); formulário em modal.
 
 **Critérios de aceite**
 - CA-03.1 — Admin cadastra Tradução pt-BR → en-US a 0,12 e a combinação aparece na grade.
@@ -418,7 +418,7 @@
 **Dados**
 - Modelo de workflow — seleção, obrigatório
 - Nome do projeto — texto, gerado a partir da OS, editável, máx. 120 caracteres
-- Etapas (lista ordenada) — nome, tipo de freelancer necessário, ordem — copiadas do modelo
+- Etapas (lista ordenada) — nome, ordem — copiadas do modelo
 
 **Mensagens**
 - Confirmação: "Projeto [nome] criado com [n] etapas."
@@ -439,9 +439,9 @@
 > Como gestor de projeto, quero atribuir freelancers às etapas — diretamente ou solicitando disponibilidade a freelancers selecionados —, para distribuir o trabalho.
 
 **Regras de negócio**
-- ✅ O Gestor escolhe, por etapa, entre os métodos de atribuição. **MVP desta sprint:** (a) atribuição **direta** a um freelancer; (b) **solicitar disponibilidade** a vários freelancers selecionados — o **primeiro que aceitar** fica com a etapa. A seleção automática por "melhor posicionado" fica para evolução posterior (D-11, a comunicar ao cliente).
+- ✅ O Gestor escolhe, por etapa, entre os métodos de atribuição. **MVP desta sprint:** (a) atribuição **direta** a um freelancer; (b) **solicitar disponibilidade** a vários freelancers selecionados — o **primeiro que aceitar** fica com a etapa.
 - ✅ O trabalho precisa ser **disponibilizado** pelo Gestor antes de o freelancer poder aceitá-lo.
-- Só aparecem freelancers **Ativos** (S2-08), compatíveis com o tipo exigido pela etapa e com o serviço e os idiomas da OS.
+- Só aparecem freelancers **Ativos** (S2-08), compatíveis com o serviço e os idiomas da OS.
 - Quando alguém aceita, as demais solicitações daquela etapa são encerradas.
 - 🔶 Na atribuição direta a etapa já fica **Atribuída** e o freelancer apenas é avisado (não precisa aceitar); na solicitação de disponibilidade, a etapa só é atribuída quando alguém aceita.
 - Se uma solicitação ficar sem resposta, o Gestor pode cancelá-la e escolher outros.
